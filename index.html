@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UswaeKhadija | Quran Academy & Madrasa</title>
+    <meta name="description" content="Affiliated with Ahl al-Bayt (a.s) teachings and advanced research.">
+    <!-- Google Fonts: Playfair Display & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,600&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Custom Cursor Element -->
+    <div class="custom-cursor" id="custom-cursor"></div>
+
+    <!-- Top Bar (Optional small bar for extra links or contact info) -->
+    <div class="top-bar">
+        <div class="container top-bar-inner">
+            <div class="contact-info">
+                <i class="fa-solid fa-phone"></i> <span>03024271271</span> | <span>03001234567</span>
+            </div>
+            <div class="social-links">
+                <a href="#" aria-label="Our Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" aria-label="Our Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#" aria-label="Our YouTube"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header & Navigation -->
+    <header class="main-header">
+        <div class="container header-inner">
+            <!-- Logo -->
+            <a href="#" class="brand-logo">
+                <span class="logo-icon"><i class="fa-solid fa-book-open"></i></span>
+                <span class="logo-text">UswaeKhadija</span>
+            </a>
+
+            <!-- Search Bar -->
+            <div class="search-container">
+                <form id="search-form">
+                    <input type="text" placeholder="Search Research & Articles..." aria-label="Search">
+                    <button type="submit" aria-label="Submit Search"><i class="fa-solid fa-search"></i></button>
+                </form>
+            </div>
+
+            <!-- Navigation Actions -->
+            <nav class="nav-actions">
+                <button class="nav-link active" data-tab="home"><i class="fa-solid fa-home"></i> Home</button>
+                <button class="nav-link" data-tab="research"><i class="fa-solid fa-microscope"></i> Research</button>
+                <button class="nav-link" data-tab="admissions"><i class="fa-solid fa-user-graduate"></i>
+                    Admissions</button>
+                <button class="nav-link" data-tab="community"><i class="fa-solid fa-users"></i> Community</button>
+                <a href="#donate" class="btn btn-primary interactive">Support Our Mission</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <!-- Tab: Home -->
+        <div id="home" class="tab-content active">
+            <!-- Hero Section -->
+            <section id="hero" class="hero-section">
+                <div class="container hero-inner">
+                    <div class="hero-content">
+                        <h1>Illuminating Minds with the Light of Ahl al-Bayt (a.s)</h1>
+                        <p class="hero-subtitle">Join UswaeKhadija Quran Academy & Madrasa. Engage in advanced research
+                            and
+                            authentic Islamic studies under the guidance of esteemed scholars.</p>
+                        <div class="hero-actions">
+                            <a href="#portal" class="btn btn-primary">Enroll Now</a>
+                            <a href="#research-hub" class="btn btn-outline">Explore Research</a>
+                        </div>
+                    </div>
+                    <div class="hero-image">
+                        <div class="image-placeholder large-placeholder" aria-label="Classroom Setting Placeholder">
+                            <i class="fa-solid fa-mosque placeholder-icon"></i>
+                            <span>[Image Placeholder: Serene Classroom Setting]</span>
+                        </div>
+                    </div>
+                </div>
+        </div>
+
+        <!-- Tab: Research -->
+        <div id="research" class="tab-content">
+            <!-- Research Hub Section -->
+            <section class="research-section">
+                <div class="container">
+                    <div class="section-header text-center">
+                        <h2>Advanced Research Hub</h2>
+                        <p>Delve into authentic manuscripts, contemporary analysis, and scholarly publications.</p>
+                    </div>
+                    <div class="research-grid">
+                        <div class="research-card">
+                            <div class="image-placeholder small-placeholder" aria-label="Manuscript Research">
+                                <i class="fa-solid fa-scroll placeholder-icon"></i>
+                                <span>[Image: Ancient Manuscript Study]</span>
+                            </div>
+                            <div class="card-content">
+                                <h3>Digital Library</h3>
+                                <p>Access thousands of verified texts and historical documents spanning centuries of
+                                    Islamic
+                                    scholarship.</p>
+                                <a href="#" class="read-more">Browse Collection <i
+                                        class="fa-solid fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                        <div class="research-card">
+                            <div class="image-placeholder small-placeholder" aria-label="Scholarly Articles">
+                                <i class="fa-solid fa-users placeholder-icon"></i>
+                                <span>[Image: Scholars Discussing]</span>
+                            </div>
+                            <div class="card-content">
+                                <h3>Academic Journals</h3>
+                                <p>Read peer-reviewed articles from leading scholars in fiqh, tafseer, and seerah.</p>
+                                <a href="#" class="read-more">Read Journals <i class="fa-solid fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+            </section>
+        </div>
+
+        <!-- Tab: Admissions -->
+        <div id="admissions" class="tab-content">
+            <!-- Fee Structure Section -->
+            <section class="fees-section">
+                <div class="container">
+                    <div class="section-header text-center">
+                        <h2>Academic Investment</h2>
+                        <p>Structured programs tailored for all age groups. Choose your preferred currency to view
+                            pricing.
+                        </p>
+
+                        <div class="currency-toggle">
+                            <span class="currency-label active" id="pkr-label">PKR</span>
+                            <label class="switch">
+                                <input type="checkbox" id="currency-switch">
+                                <span class="slider round"></span>
+                            </label>
+                            <span class="currency-label" id="usd-label">USD</span>
+                        </div>
+                    </div>
+
+                    <div class="pricing-grid">
+                        <!-- Children -->
+                        <div class="pricing-card">
+                            <div class="card-header">
+                                <h3>Children Foundation</h3>
+                                <p>Ages 5-12</p>
+                            </div>
+                            <div class="price-display">
+                                <span class="currency-symbol">Rs</span>
+                                <span class="price-amount" data-pkr="5000" data-usd="20">5000</span>
+                                <span class="price-period">/mo</span>
+                            </div>
+                            <ul class="features-list">
+                                <li><i class="fa-solid fa-check"></i> Basic Quranic Reading</li>
+                                <li><i class="fa-solid fa-check"></i> Foundational Aqaid</li>
+                                <li><i class="fa-solid fa-check"></i> Islamic Morals (Akhlaq)</li>
+                            </ul>
+                            <button class="btn btn-outline full-width">Select Plan</button>
+                        </div>
+
+                        <!-- Youth -->
+                        <div class="pricing-card featured">
+                            <div class="card-header">
+                                <h3>Youth Comprehensive</h3>
+                                <p>Ages 13-18</p>
+                            </div>
+                            <div class="price-display">
+                                <span class="currency-symbol">Rs</span>
+                                <span class="price-amount" data-pkr="8000" data-usd="30">8000</span>
+                                <span class="price-period">/mo</span>
+                            </div>
+                            <ul class="features-list">
+                                <li><i class="fa-solid fa-check"></i> Advanced Tajweed</li>
+                                <li><i class="fa-solid fa-check"></i> Tafseer & Seerah</li>
+                                <li><i class="fa-solid fa-check"></i> Contemporary Issues</li>
+                            </ul>
+                            <button class="btn btn-primary full-width">Select Plan</button>
+                        </div>
+
+                        <!-- Adults -->
+                        <div class="pricing-card">
+                            <div class="card-header">
+                                <h3>Adult Research & Fiqh</h3>
+                                <p>Ages 19+</p>
+                            </div>
+                            <div class="price-display">
+                                <span class="currency-symbol">Rs</span>
+                                <span class="price-amount" data-pkr="12000" data-usd="45">12000</span>
+                                <span class="price-period">/mo</span>
+                            </div>
+                            <ul class="features-list">
+                                <li><i class="fa-solid fa-check"></i> Specialized Fiqh Studies</li>
+                                <li><i class="fa-solid fa-check"></i> Access to Research Hub</li>
+                                <li><i class="fa-solid fa-check"></i> 1-on-1 Scholar Sessions</li>
+                            </ul>
+                            <button class="btn btn-outline full-width">Select Plan</button>
+                        </div>
+                    </div>
+            </section>
+        </div>
+
+        <!-- Tab: Community -->
+        <div id="community" class="tab-content">
+            <!-- Student Reviews Section -->
+            <section class="reviews-section">
+                <div class="container">
+                    <div class="section-header text-center">
+                        <h2>Community Trust</h2>
+                        <p>Read experiences from our students and scholars worldwide.</p>
+                    </div>
+
+                    <div class="reviews-grid">
+                        <div class="review-card">
+                            <div class="review-header">
+                                <i class="fa-solid fa-user-circle user-icon"></i>
+                                <div>
+                                    <h4>Ali Reza</h4>
+                                    <span class="review-role">Youth Program Student</span>
+                                </div>
+                            </div>
+                            <p class="review-text">"The advanced tajweed classes are phenomenal. The teachers are very
+                                patient and highly knowledgeable."</p>
+                            <div class="review-rating">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                        <div class="review-card">
+                            <div class="review-header">
+                                <i class="fa-solid fa-user-circle user-icon"></i>
+                                <div>
+                                    <h4>Fatima Zahra</h4>
+                                    <span class="review-role">Research Scholar</span>
+                                </div>
+                            </div>
+                            <p class="review-text">"Having access to the digital manuscript library has been invaluable
+                                for
+                                my post-graduate thesis."</p>
+                            <div class="review-rating">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="submit-review-action text-center mt-lg">
+                        <p>Are you a current student? Share your experience.</p>
+                        <button id="submit-review-btn" class="btn btn-outline">Submit Feedback</button>
+                    </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <a href="#" class="brand-logo footer-logo">
+                    <span class="logo-icon"><i class="fa-solid fa-book-open"></i></span>
+                    <span class="logo-text" style="color: white;">UswaeKhadija</span>
+                </a>
+                <p>Affiliated with Ahl al-Bayt (a.s) teachings and advanced research.</p>
+                <div class="social-links footer-socials">
+                    <a href="#" aria-label="Our Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="Our Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Our YouTube"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><button class="nav-link footer-tab-link" data-tab="research">Research & Articles</button></li>
+                    <li><button class="nav-link footer-tab-link" data-tab="admissions">Admissions</button></li>
+                    <li><button class="nav-link footer-tab-link" data-tab="community">Community</button></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h4>Contact Us</h4>
+                <ul>
+                    <li><i class="fa-solid fa-phone"></i> 03024271271</li>
+                    <li><i class="fa-solid fa-phone"></i> 03001234567</li>
+                    <li><i class="fa-solid fa-envelope"></i> info@uswaekhadija.edu</li>
+                </ul>
+            </div>
+
+            <div class="footer-action">
+                <h4>Support Us</h4>
+                <p>Your contributions help us sustain advanced research and provide scholarships.</p>
+                <a href="#donate" class="btn btn-primary">Support Our Mission</a>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <p>&copy; 2026 UswaeKhadija Quran Academy & Madrasa. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+</body>
+
+</html>
